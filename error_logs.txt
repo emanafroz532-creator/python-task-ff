@@ -1,0 +1,2 @@
+class_9A.csv: Row 4: Invalid marks 'invalid' (not a number)
+class_9C.csv: Row 4: Insufficient columns (has 2, needs 4)
